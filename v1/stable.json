@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "channel": "stable",
+  "generated": "2026-12-28T09:40:21Z",
+  "releases": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-28",
+      "notes": "Viper 0.1.0",
+      "images": {
+        "s3-16mb": {
+          "layout": "37744231",
+          "app": {
+            "url": "https://github.com/sodank808/viper-firmware/releases/download/v0.1.0/viper-0.1.0-s3-16mb.bin",
+            "size": 3497008,
+            "sha256": "51e4fc07029547969b5de3eee1dfaaf0fb078377783e26e46d1fc618ab5d3359"
+          },
+          "littlefs": {
+            "url": "https://github.com/sodank808/viper-firmware/releases/download/v0.1.0/viper-0.1.0-s3-16mb-files.zip",
+            "size": 379810,
+            "sha256": "401f5a0b90b5ba8cc69dbe0af46a5d635f8d124d9aa5bb9567e7e37795049069"
+          }
+        }
+      }
+    }
+  ]
+}
